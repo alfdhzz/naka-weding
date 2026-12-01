@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naka Weding — Nadia &amp; Raka</title>
+  <meta name="application-name" content="Naka Weding" />
+  <meta
+    name="description"
+    content="Naka Weding — Undangan Pernikahan Nadia Larasati, S.Ars. &amp; Raka Pradipta, S.T. — Sabtu, 24 April 2027, Plataran Menteng, Jakarta."
+  />
+
+  <!-- Open Graph / WhatsApp & Social Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Naka Weding" />
+  <meta property="og:title" content="Naka Weding — Nadia &amp; Raka (24 April 2027)" />
+  <meta
+    property="og:description"
+    content="Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami."
+  />
+  <meta
+    property="og:image"
+    content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&h=630&q=80"
+  />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#091A3D" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23091A3D'/%3E%3Ctext x='50%25' y='53%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='400' font-size='21' letter-spacing='2' fill='%23E0ECF3'%3ENW%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Manrope (Clean Architectural Display) & DM Sans (Open, Airy Body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Manrope:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#091A3D',
+            denim: '#245B93',
+            sky: '#4DABCA',
+            arctic: '#90D2E0',
+            ice: '#E0ECF3',
+            mist: '#F8FBFD',
+          },
+          fontFamily: {
+            display: ['"Manrope"', 'system-ui', '-apple-system', 'sans-serif'],
+            sans: ['"DM Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            subtle: '0 4px 24px -4px rgba(9, 26, 61, 0.05)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root {
+      --color-midnight: #091A3D;
+      --color-denim: #245B93;
+      --color-sky: #4DABCA;
+      --color-arctic: #90D2E0;
+      --color-ice: #E0ECF3;
+      --color-mist: #F8FBFD;
+    }
+
+    body {
+      background-color: #E0ECF3;
+      color: #091A3D;
+      font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.85;
+      letter-spacing: 0.012em;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+      letter-spacing: 0.015em;
+    }
+
+    /* Clean Architectural Card Surface */
+    .editorial-card {
+      background-color: #F8FBFD;
+      border: 1px solid rgba(36, 91, 147, 0.14);
+      box-shadow: 0 4px 24px -4px rgba(9, 26, 61, 0.05);
+    }
+
+    .hairline-border {
+      border-color: rgba(36, 91, 147, 0.15);
+    }
+
+    /* Ocean Mesh Gradient — Cover Gate (Matching Uploaded Ocean Palette) */
+    .ocean-mesh-cover {
+      position: relative;
+      background-color: #091A3D;
+      background-image:
+        radial-gradient(circle at 82% 18%, rgba(224, 236, 243, 0.90) 0%, rgba(224, 236, 243, 0) 45%),
+        radial-gradient(circle at 50% 48%, rgba(144, 210, 224, 0.76) 0%, rgba(144, 210, 224, 0) 54%),
+        radial-gradient(circle at 28% 74%, rgba(77, 171, 202, 0.84) 0%, rgba(77, 171, 202, 0) 55%),
+        radial-gradient(circle at 12% 14%, #091A3D 0%, rgba(9, 26, 61, 0) 56%),
+        radial-gradient(circle at 90% 90%, #091A3D 0%, rgba(9, 26, 61, 0) 48%),
+        linear-gradient(135deg, #091A3D 0%, #245B93 48%, #4DABCA 78%, #091A3D 100%);
+    }
+
+    .ocean-mesh-scrim {
+      background: radial-gradient(
+        ellipse 76% 68% at 50% 52%,
+        rgba(9, 26, 61, 0.54) 0%,
+        rgba(9, 26, 61, 0.28) 65%,
+        rgba(9, 26, 61, 0.14) 100%
+      );
+    }
+
+    .ocean-noise::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.035;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Ocean Mesh Gradient — Digital Envelope Card */
+    .ocean-mesh-card {
+      position: relative;
+      overflow: hidden;
+      background-color: #091A3D;
+      background-image:
+        radial-gradient(circle at 86% 18%, rgba(144, 210, 224, 0.42) 0%, rgba(144, 210, 224, 0) 48%),
+        radial-gradient(circle at 22% 84%, rgba(77, 171, 202, 0.46) 0%, rgba(77, 171, 202, 0) 54%),
+        linear-gradient(135deg, #091A3D 0%, #245B93 62%, #091A3D 100%);
+      box-shadow: 0 4px 24px -4px rgba(9, 26, 61, 0.10);
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .animate-spin-slow {
+      animation: spinSlow 9s linear infinite;
+    }
+
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-on-scroll {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .animate-spin-slow {
+        animation: none;
+      }
+    }
+
+    .guestbook-scroll::-webkit-scrollbar {
+      width: 5px;
+    }
+    .guestbook-scroll::-webkit-scrollbar-track {
+      background: #E0ECF3;
+      border-radius: 9999px;
+    }
+    .guestbook-scroll::-webkit-scrollbar-thumb {
+      background: rgba(36, 91, 147, 0.3);
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+
+<body class="overflow-hidden selection:bg-arctic/40 selection:text-midnight">
+  <!-- ===================================================================== -->
+  <!-- 1. COVER GATE (LAYAR PEMBUKA PENUH 100dvh — MODERN CLEAN)             -->
+  <!-- ===================================================================== -->
+  <section
+    id="cover-gate"
+    aria-label="Pembuka Undangan Pernikahan"
+    class="fixed inset-0 z-50 h-[100dvh] w-full ocean-mesh-cover ocean-noise transition-all duration-700 ease-out flex flex-col justify-between px-6 py-10 sm:px-12 sm:py-14"
+  >
+    <div class="ocean-mesh-scrim absolute inset-0 pointer-events-none"></div>
+
+    <!-- Top Metadata Row -->
+    <div class="relative z-10 w-full max-w-4xl mx-auto flex items-center justify-between text-xs tracking-[0.14em] uppercase text-ice/90">
+      <span>Naka Weding</span>
+      <time datetime="2027-04-24">24.04.2027</time>
+    </div>
+
+    <!-- Center Spacious Couple Title -->
+    <div class="relative z-10 w-full max-w-4xl mx-auto my-auto py-10 text-center">
+      <h1 class="font-display font-light text-4xl sm:text-6xl md:text-7xl text-mist leading-[1.25] tracking-[0.03em]">
+        Nadia &amp; Raka
+      </h1>
+      <p class="mt-6 text-sm sm:text-base text-ice/90 tracking-[0.06em]">
+        Sabtu, 24 April 2027 &mdash; Jakarta
+      </p>
+    </div>
+
+    <!-- Bottom Guest Personalization & Clean Pill CTA -->
+    <div class="relative z-10 w-full max-w-md mx-auto text-center">
+      <div class="pt-7 border-t border-ice/25">
+        <p class="text-xs sm:text-[13px] text-ice/80 tracking-[0.04em]">
+          Kepada Yth. Bapak/Ibu/Saudara/i
+        </p>
+        <p
+          id="cover-guest-name"
+          class="mt-2.5 font-display text-xl sm:text-2xl font-normal text-mist tracking-[0.015em] leading-snug break-words"
+        >
+          Tamu Undangan
+        </p>
+
+        <div class="mt-8">
+          <button
+            id="open-invitation-btn"
+            type="button"
+            class="min-h-[48px] inline-flex items-center justify-center gap-3 rounded-full bg-ice text-midnight hover:bg-mist active:scale-[0.99] px-9 py-3.5 text-[15px] font-medium tracking-[0.02em] transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-arctic"
+          >
+            <span>Buka Undangan</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" stroke-width="1.5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- DESKTOP STICKY HEADER                                                 -->
+  <!-- ===================================================================== -->
+  <header class="hidden md:block sticky top-0 z-30 bg-mist/95 border-b hairline-border">
+    <div class="max-w-5xl mx-auto px-8 h-20 flex items-center justify-between">
+      <a
+        href="#hero"
+        class="font-display text-base tracking-[0.12em] uppercase text-midnight font-medium"
+      >
+        Naka Weding
+      </a>
+      <nav aria-label="Navigasi Utama Desktop" class="flex items-center gap-9 text-[14px] tracking-[0.02em] text-midnight/75">
+        <a href="#mempelai" data-nav-link="mempelai" class="hover:text-denim transition-colors py-2">Mempelai</a>
+        <a href="#acara" data-nav-link="acara" class="hover:text-denim transition-colors py-2">Acara</a>
+        <a href="#galeri" data-nav-link="galeri" class="hover:text-denim transition-colors py-2">Galeri</a>
+        <a href="#hadiah" data-nav-link="hadiah" class="hover:text-denim transition-colors py-2">Tanda Kasih</a>
+        <a href="#rsvp" data-nav-link="rsvp" class="hover:text-denim transition-colors py-2">RSVP</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT                                                          -->
+  <!-- ===================================================================== -->
+  <main id="main-content">
+    <!-- =================================================================== -->
+    <!-- 2. HERO SECTION & COUNTDOWN TIMER                                   -->
+    <!-- =================================================================== -->
+    <section id="hero" class="py-20 md:py-32 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto space-y-20 md:space-y-24">
+        <!-- Asymmetric Modern Editorial Hero Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-14 items-center">
+          <!-- Left Typography Column -->
+          <div class="md:col-span-6 reveal-on-scroll">
+            <p class="text-xs uppercase tracking-[0.16em] text-denim font-medium">
+              Undangan Pernikahan
+            </p>
+            <h2 class="mt-5 font-display font-light text-4xl sm:text-5xl md:text-6xl text-midnight leading-[1.22] tracking-[0.02em]">
+              Nadia Larasati<br />&amp; Raka Pradipta
+            </h2>
+            <p class="mt-7 text-base text-midnight/75 leading-[1.9] max-w-md">
+              Bersama keluarga besar, kami mengundang Anda untuk hadir dan berbagi kebahagiaan pada hari pernikahan kami.
+            </p>
+
+            <div class="mt-9 pt-7 border-t hairline-border flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-x-6 text-sm text-midnight/85 tracking-[0.02em]">
+              <span>Sabtu, 24 April 2027</span>
+              <span class="hidden sm:inline text-denim/40">/</span>
+              <span>Plataran Menteng, Jakarta</span>
+            </div>
+          </div>
+
+          <!-- Right Clean Vertical Portrait (rounded-2xl, no nested cliché border) -->
+          <figure class="md:col-span-6 reveal-on-scroll">
+            <div class="overflow-hidden rounded-2xl aspect-[4/5] bg-mist shadow-subtle border hairline-border">
+              <img
+                src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80"
+                alt="Potret utama pasangan pengantin Nadia dan Raka"
+                loading="eager"
+                class="w-full h-full object-cover object-center"
+              />
+            </div>
+          </figure>
+        </div>
+
+        <!-- Clean Spacious Quote & Countdown Row -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-14 items-start pt-6">
+          <!-- Verse / Quote with Left Hairline Accent -->
+          <div class="md:col-span-6 pl-6 border-l border-denim/45 reveal-on-scroll">
+            <blockquote class="text-[16px] sm:text-[17px] text-midnight/85 leading-[1.95] tracking-[0.012em]">
+              &ldquo;Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.&rdquo;
+            </blockquote>
+            <p class="mt-5 text-xs uppercase tracking-[0.16em] text-denim font-medium">
+              QS. Ar-Rum: 21
+            </p>
+          </div>
+
+          <!-- Real-Time Countdown Timer (4 Spacious Boxes) -->
+          <div class="md:col-span-6 reveal-on-scroll">
+            <p class="text-xs uppercase tracking-[0.16em] text-midnight/65 font-medium mb-5">
+              Menuju Hari Pernikahan
+            </p>
+            <div
+              id="countdown-grid"
+              aria-label="Hitung mundur menuju hari pernikahan"
+              class="grid grid-cols-4 gap-3 sm:gap-4"
+            >
+              <div class="editorial-card rounded-2xl py-6 px-3 text-center">
+                <span
+                  id="cd-days"
+                  class="block font-display text-2xl sm:text-3xl font-normal text-midnight tabular-nums tracking-[0.03em]"
+                >00</span>
+                <span class="mt-3 block text-[11px] uppercase tracking-[0.14em] text-denim">
+                  Hari
+                </span>
+              </div>
+              <div class="editorial-card rounded-2xl py-6 px-3 text-center">
+                <span
+                  id="cd-hours"
+                  class="block font-display text-2xl sm:text-3xl font-normal text-midnight tabular-nums tracking-[0.03em]"
+                >00</span>
+                <span class="mt-3 block text-[11px] uppercase tracking-[0.14em] text-denim">
+                  Jam
+                </span>
+              </div>
+              <div class="editorial-card rounded-2xl py-6 px-3 text-center">
+                <span
+                  id="cd-minutes"
+                  class="block font-display text-2xl sm:text-3xl font-normal text-midnight tabular-nums tracking-[0.03em]"
+                >00</span>
+                <span class="mt-3 block text-[11px] uppercase tracking-[0.14em] text-denim">
+                  Menit
+                </span>
+              </div>
+              <div class="editorial-card rounded-2xl py-6 px-3 text-center">
+                <span
+                  id="cd-seconds"
+                  class="block font-display text-2xl sm:text-3xl font-normal text-midnight tabular-nums tracking-[0.03em]"
+                >00</span>
+                <span class="mt-3 block text-[11px] uppercase tracking-[0.14em] text-denim">
+                  Detik
+                </span>
+              </div>
+            </div>
+            <p id="countdown-status" class="hidden mt-4 text-sm text-denim font-medium"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. PROFIL MEMPELAI (BRIDE & GROOM)                                  -->
+    <!-- =================================================================== -->
+    <section id="mempelai" class="bg-mist border-y hairline-border py-24 md:py-32 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto">
+        <!-- Editorial Split Section Header -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-12 items-end pb-14 border-b hairline-border reveal-on-scroll">
+          <div class="md:col-span-6">
+            <p class="text-xs uppercase tracking-[0.16em] text-denim font-medium">
+              01 &mdash; Mempelai
+            </p>
+            <h2 class="mt-4 font-display font-light text-3xl sm:text-4xl md:text-5xl text-midnight leading-[1.28]">
+              Profil Kedua Mempelai
+            </h2>
+          </div>
+          <p class="md:col-span-6 text-[16px] text-midnight/75 leading-[1.9]">
+            Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa, kami bermaksud menyelenggarakan pernikahan putra-putri kami.
+          </p>
+        </div>
+
+        <!-- 1-Col Mobile / 2-Col Desktop Clean Portrait Grid -->
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-14 md:gap-16">
+          <!-- Mempelai Wanita -->
+          <article class="reveal-on-scroll">
+            <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-ice border hairline-border">
+              <img
+                src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=800&q=80"
+                alt="Potret Mempelai Wanita Nadia Larasati, S.Ars."
+                loading="lazy"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+
+            <div class="mt-8">
+              <p class="text-xs uppercase tracking-[0.15em] text-denim font-medium">
+                Mempelai Wanita
+              </p>
+              <h3 class="mt-3 font-display text-2xl sm:text-3xl font-normal text-midnight leading-[1.35]">
+                Nadia Larasati, S.Ars.
+              </h3>
+              <p class="mt-4 text-[16px] text-midnight/75 leading-[1.85]">
+                Putri pertama dari Bapak Ir. Hendra Wijaya &amp; Ibu Ratna Kusuma
+              </p>
+              <div class="mt-5">
+                <a
+                  href="https://instagram.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram Nadia Larasati"
+                  class="min-h-[44px] inline-flex items-center gap-2 text-sm text-denim hover:text-sky transition-colors tracking-[0.02em]"
+                >
+                  <span>@nadialarasati</span>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mempelai Pria -->
+          <article class="reveal-on-scroll">
+            <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-ice border hairline-border">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80"
+                alt="Potret Mempelai Pria Raka Pradipta, S.T."
+                loading="lazy"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+
+            <div class="mt-8">
+              <p class="text-xs uppercase tracking-[0.15em] text-denim font-medium">
+                Mempelai Pria
+              </p>
+              <h3 class="mt-3 font-display text-2xl sm:text-3xl font-normal text-midnight leading-[1.35]">
+                Raka Pradipta, S.T.
+              </h3>
+              <p class="mt-4 text-[16px] text-midnight/75 leading-[1.85]">
+                Putra kedua dari Bapak Drs. Bambang Santoso &amp; Ibu Dewi Anggraini
+              </p>
+              <div class="mt-5">
+                <a
+                  href="https://instagram.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram Raka Pradipta"
+                  class="min-h-[44px] inline-flex items-center gap-2 text-sm text-denim hover:text-sky transition-colors tracking-[0.02em]"
+                >
+                  <span>@rakapradipta</span>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. DETAIL ACARA (AKAD & RESEPSI)                                    -->
+    <!-- =================================================================== -->
+    <section id="acara" class="py-24 md:py-32 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto">
+        <!-- Editorial Split Section Header -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-12 items-end pb-14 border-b hairline-border reveal-on-scroll">
+          <div class="md:col-span-6">
+            <p class="text-xs uppercase tracking-[0.16em] text-denim font-medium">
+              02 &mdash; Rangkaian Acara
+            </p>
+            <h2 class="mt-4 font-display font-light text-3xl sm:text-4xl md:text-5xl text-midnight leading-[1.28]">
+              Waktu &amp; Lokasi
+            </h2>
+          </div>
+          <p class="md:col-span-6 text-[16px] text-midnight/75 leading-[1.9]">
+            Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.
+          </p>
+        </div>
+
+        <!-- 2 Spacious Event Cards -->
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
+          <!-- Akad Nikah -->
+          <article class="editorial-card rounded-2xl p-8 sm:p-10 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <p class="text-xs uppercase tracking-[0.15em] text-denim font-medium">
+                Sesi Pertama
+              </p>
+              <h3 class="mt-3 font-display text-2xl sm:text-3xl font-normal text-midnight leading-[1.35]">
+                Akad Nikah
+              </h3>
+
+              <div class="mt-8 pt-8 border-t hairline-border space-y-6 text-[16px]">
+                <div>
+                  <p class="text-xs uppercase tracking-[0.14em] text-midnight/55 mb-1.5">
+                    Hari &amp; Tanggal
+                  </p>
+                  <p class="font-medium text-midnight">Sabtu, 24 April 2027</p>
+                </div>
+
+                <div>
+                  <p class="text-xs uppercase tracking-[0.14em] text-midnight/55 mb-1.5">
+                    Waktu
+                  </p>
+                  <p class="font-medium text-midnight">08.00 &ndash; 10.00 WIB</p>
+                </div>
+
+                <div>
+                  <p class="text-xs uppercase tracking-[0.14em] text-midnight/55 mb-1.5">
+                    Tempat
+                  </p>
+                  <p class="font-medium text-midnight">Glass House, Plataran Menteng</p>
+                  <p class="mt-2 text-midnight/75 text-[15px] leading-[1.85]">
+                    Jl. HOS. Cokroaminoto No. 42, Gondangdia, Kec. Menteng, Jakarta Pusat 10350
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-10 pt-6 border-t hairline-border space-y-3">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=-6.193125,106.832194"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="min-h-[48px] w-full inline-flex items-center justify-center gap-2.5 rounded-xl bg-denim hover:bg-sky text-mist px-6 py-3 text-[15px] font-medium tracking-[0.02em] transition-colors"
+              >
+                <span>Lihat Lokasi (Google Maps)</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+              </a>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a
+                  id="gcal-akad-link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="min-h-[46px] inline-flex items-center justify-center rounded-xl border border-denim/25 hover:border-sky text-midnight hover:text-denim px-4 py-2.5 text-sm font-medium transition-colors"
+                >
+                  Simpan ke Kalender
+                </a>
+                <button
+                  type="button"
+                  data-ics-event="akad"
+                  class="min-h-[46px] inline-flex items-center justify-center rounded-xl border hairline-border hover:border-denim/40 text-midnight/75 hover:text-midnight px-4 py-2.5 text-sm font-medium transition-colors"
+                >
+                  Unduh File .ics
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Resepsi -->
+          <article class="editorial-card rounded-2xl p-8 sm:p-10 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <p class="text-xs uppercase tracking-[0.15em] text-denim font-medium">
+                Sesi Kedua
+              </p>
+              <h3 class="mt-3 font-display text-2xl sm:text-3xl font-normal text-midnight leading-[1.35]">
+                Resepsi Pernikahan
+              </h3>
+
+              <div class="mt-8 pt-8 border-t hairline-border space-y-6 text-[16px]">
+                <div>
+                  <p class="text-xs uppercase tracking-[0.14em] text-midnight/55 mb-1.5">
+                    Hari &amp; Tanggal
+                  </p>
+                  <p class="font-medium text-midnight">Sabtu, 24 April 2027</p>
+                </div>
+
+                <div>
+                  <p class="text-xs uppercase tracking-[0.14em] text-midnight/55 mb-1.5">
+                    Waktu
+                  </p>
+                  <p class="font-medium text-midnight">11.00 &ndash; 14.00 WIB</p>
+                </div>
+
+                <div>
+                  <p class="text-xs uppercase tracking-[0.14em] text-midnight/55 mb-1.5">
+                    Tempat
+                  </p>
+                  <p class="font-medium text-midnight">Ballroom Utama, Plataran Menteng</p>
+                  <p class="mt-2 text-midnight/75 text-[15px] leading-[1.85]">
+                    Jl. HOS. Cokroaminoto No. 42, Gondangdia, Kec. Menteng, Jakarta Pusat 10350
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-10 pt-6 border-t hairline-border space-y-3">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=-6.193125,106.832194"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="min-h-[48px] w-full inline-flex items-center justify-center gap-2.5 rounded-xl bg-denim hover:bg-sky text-mist px-6 py-3 text-[15px] font-medium tracking-[0.02em] transition-colors"
+              >
+                <span>Lihat Lokasi (Google Maps)</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+              </a>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a
+                  id="gcal-resepsi-link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="min-h-[46px] inline-flex items-center justify-center rounded-xl border border-denim/25 hover:border-sky text-midnight hover:text-denim px-4 py-2.5 text-sm font-medium transition-colors"
+                >
+                  Simpan ke Kalender
+                </a>
+                <button
+                  type="button"
+                  data-ics-event="resepsi"
+                  class="min-h-[46px] inline-flex items-center justify-center rounded-xl border hairline-border hover:border-denim/40 text-midnight/75 hover:text-midnight px-4 py-2.5 text-sm font-medium transition-colors"
+                >
+                  Unduh File .ics
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. GALERI FOTO (EDITORIAL GRID + LIGHTBOX)                          -->
+    <!-- =================================================================== -->
+    <section id="galeri" class="bg-mist border-y hairline-border py-24 md:py-32 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto">
+        <!-- Editorial Split Section Header -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-12 items-end pb-14 border-b hairline-border reveal-on-scroll">
+          <div class="md:col-span-6">
+            <p class="text-xs uppercase tracking-[0.16em] text-denim font-medium">
+              03 &mdash; Galeri
+            </p>
+            <h2 class="mt-4 font-display font-light text-3xl sm:text-4xl md:text-5xl text-midnight leading-[1.28]">
+              Potret Kebersamaan
+            </h2>
+          </div>
+          <p class="md:col-span-6 text-[16px] text-midnight/75 leading-[1.9]">
+            Setiap langkah sederhana yang mempertemukan kami dalam satu cerita yang utuh. Klik foto untuk melihat ukuran penuh.
+          </p>
+        </div>
+
+        <!-- 2 Columns Mobile / 3 Columns Desktop Clean Grid -->
+        <div class="mt-16 grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 reveal-on-scroll">
+          <button
+            type="button"
+            data-lightbox-index="0"
+            aria-label="Perbesar foto galeri 1"
+            class="group relative overflow-hidden rounded-2xl aspect-[4/5] bg-ice focus:outline-none focus-visible:ring-2 focus-visible:ring-denim"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80"
+              alt="Nadia dan Raka berjalan bersama saat sesi foto sore hari"
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </button>
+
+          <button
+            type="button"
+            data-lightbox-index="1"
+            aria-label="Perbesar foto galeri 2"
+            class="group relative overflow-hidden rounded-2xl aspect-[4/5] bg-ice focus:outline-none focus-visible:ring-2 focus-visible:ring-denim"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80"
+              alt="Genggaman tangan dan cincin pertunangan Nadia dan Raka"
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </button>
+
+          <button
+            type="button"
+            data-lightbox-index="2"
+            aria-label="Perbesar foto galeri 3"
+            class="group relative overflow-hidden rounded-2xl aspect-[4/5] bg-ice focus:outline-none focus-visible:ring-2 focus-visible:ring-denim"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=80"
+              alt="Potret dekat kebahagiaan Nadia dan Raka"
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </button>
+
+          <button
+            type="button"
+            data-lightbox-index="3"
+            aria-label="Perbesar foto galeri 4"
+            class="group relative overflow-hidden rounded-2xl aspect-[4/5] bg-ice focus:outline-none focus-visible:ring-2 focus-visible:ring-denim"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=900&q=80"
+              alt="Momen tawa hangat pasangan mempelai di taman"
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </button>
+
+          <button
+            type="button"
+            data-lightbox-index="4"
+            aria-label="Perbesar foto galeri 5"
+            class="group relative overflow-hidden rounded-2xl aspect-[4/5] bg-ice focus:outline-none focus-visible:ring-2 focus-visible:ring-denim"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=900&q=80"
+              alt="Detail buket bunga putih bernuansa klasik"
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </button>
+
+          <button
+            type="button"
+            data-lightbox-index="5"
+            aria-label="Perbesar foto galeri 6"
+            class="group relative overflow-hidden rounded-2xl aspect-[4/5] bg-ice focus:outline-none focus-visible:ring-2 focus-visible:ring-denim"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=80"
+              alt="Siluet romantis Nadia dan Raka menjelang senja"
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. AMPLOP DIGITAL (WEDDING GIFT)                                    -->
+    <!-- =================================================================== -->
+    <section id="hadiah" class="py-24 md:py-32 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto">
+        <!-- Editorial Split Section Header -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-12 items-end pb-14 border-b hairline-border reveal-on-scroll">
+          <div class="md:col-span-6">
+            <p class="text-xs uppercase tracking-[0.16em] text-denim font-medium">
+              04 &mdash; Tanda Kasih
+            </p>
+            <h2 class="mt-4 font-display font-light text-3xl sm:text-4xl md:text-5xl text-midnight leading-[1.28]">
+              Amplop Digital
+            </h2>
+          </div>
+          <p class="md:col-span-6 text-[16px] text-midnight/75 leading-[1.9]">
+            Doa restu dan kehadiran Anda adalah hadiah paling berarti bagi kami. Apabila Anda ingin menyampaikan tanda kasih secara digital maupun fisik, berikut informasinya.
+          </p>
+        </div>
+
+        <!-- Debit-Card Style Digital Envelope Cards (Ocean Mesh Gradient) -->
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-8 reveal-on-scroll">
+          <!-- BCA Card -->
+          <article class="ocean-mesh-card ocean-noise rounded-2xl p-8 sm:p-9 text-mist flex flex-col justify-between min-h-[250px] border border-arctic/20">
+            <div class="flex items-center justify-between">
+              <span class="text-xs uppercase tracking-[0.16em] text-ice/80">
+                Rekening Tujuan
+              </span>
+              <span class="font-display text-xl font-semibold tracking-[0.08em] text-mist">
+                BCA
+              </span>
+            </div>
+
+            <div class="my-8">
+              <p class="font-display text-2xl sm:text-[26px] tracking-[0.14em] font-normal text-mist tabular-nums">
+                5271 8492 01
+              </p>
+              <p class="mt-3 text-[15px] text-ice/85 tracking-[0.02em]">
+                a.n. Nadia Larasati
+              </p>
+            </div>
+
+            <div class="flex justify-start">
+              <button
+                type="button"
+                data-copy-value="5271849201"
+                data-default-label="Salin Nomor Rekening"
+                class="copy-btn min-h-[46px] inline-flex items-center gap-2.5 rounded-xl bg-ice text-midnight hover:bg-mist px-5 py-2.5 text-sm font-medium tracking-[0.02em] transition-colors"
+              >
+                <span class="icon-copy inline-flex"><i data-lucide="copy" class="w-4 h-4" stroke-width="1.5"></i></span>
+                <span class="icon-check hidden"><i data-lucide="check" class="w-4 h-4 text-denim" stroke-width="1.5"></i></span>
+                <span class="copy-label">Salin Nomor Rekening</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Mandiri Card -->
+          <article class="ocean-mesh-card ocean-noise rounded-2xl p-8 sm:p-9 text-mist flex flex-col justify-between min-h-[250px] border border-arctic/20">
+            <div class="flex items-center justify-between">
+              <span class="text-xs uppercase tracking-[0.16em] text-ice/80">
+                Rekening Tujuan
+              </span>
+              <span class="font-display text-xl font-semibold tracking-[0.06em] text-mist">
+                Mandiri
+              </span>
+            </div>
+
+            <div class="my-8">
+              <p class="font-display text-2xl sm:text-[26px] tracking-[0.14em] font-normal text-mist tabular-nums">
+                1310 0194 8273 6
+              </p>
+              <p class="mt-3 text-[15px] text-ice/85 tracking-[0.02em]">
+                a.n. Raka Pradipta
+              </p>
+            </div>
+
+            <div class="flex justify-start">
+              <button
+                type="button"
+                data-copy-value="1310019482736"
+                data-default-label="Salin Nomor Rekening"
+                class="copy-btn min-h-[46px] inline-flex items-center gap-2.5 rounded-xl bg-ice text-midnight hover:bg-mist px-5 py-2.5 text-sm font-medium tracking-[0.02em] transition-colors"
+              >
+                <span class="icon-copy inline-flex"><i data-lucide="copy" class="w-4 h-4" stroke-width="1.5"></i></span>
+                <span class="icon-check hidden"><i data-lucide="check" class="w-4 h-4 text-denim" stroke-width="1.5"></i></span>
+                <span class="copy-label">Salin Nomor Rekening</span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Physical Gift Address Card -->
+        <article class="mt-8 editorial-card rounded-2xl p-8 sm:p-10 flex flex-col sm:flex-row sm:items-center justify-between gap-8 reveal-on-scroll">
+          <div class="max-w-xl">
+            <p class="text-xs uppercase tracking-[0.15em] text-denim font-medium">
+              Pengiriman Kado Fisik
+            </p>
+            <h3 class="mt-2.5 font-display text-xl sm:text-2xl font-normal text-midnight">
+              Kediaman Nadia &amp; Raka
+            </h3>
+            <p class="mt-3 text-[15.5px] text-midnight/75 leading-[1.85]">
+              Jl. Kemang Selatan VIII No. 18, Bangka, Kec. Mampang Prapatan, Jakarta Selatan 12730
+            </p>
+          </div>
+
+          <div class="shrink-0">
+            <button
+              type="button"
+              data-copy-value="Nadia Larasati & Raka Pradipta — Jl. Kemang Selatan VIII No. 18, Bangka, Mampang Prapatan, Jakarta Selatan 12730"
+              data-default-label="Salin Alamat"
+              class="copy-btn min-h-[46px] w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-xl border border-denim/25 hover:border-sky text-midnight hover:text-denim px-6 py-3 text-sm font-medium tracking-[0.02em] transition-colors"
+            >
+              <span class="icon-copy inline-flex"><i data-lucide="copy" class="w-4 h-4" stroke-width="1.5"></i></span>
+              <span class="icon-check hidden"><i data-lucide="check" class="w-4 h-4 text-denim" stroke-width="1.5"></i></span>
+              <span class="copy-label">Salin Alamat</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 7. FORM RSVP & UCAPAN TAMU (GUESTBOOK)                              -->
+    <!-- =================================================================== -->
+    <section id="rsvp" class="bg-mist border-t hairline-border py-24 md:py-32 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto">
+        <!-- Editorial Split Section Header -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-12 items-end pb-14 border-b hairline-border reveal-on-scroll">
+          <div class="md:col-span-6">
+            <p class="text-xs uppercase tracking-[0.16em] text-denim font-medium">
+              05 &mdash; Kehadiran &amp; Doa
+            </p>
+            <h2 class="mt-4 font-display font-light text-3xl sm:text-4xl md:text-5xl text-midnight leading-[1.28]">
+              RSVP &amp; Ucapan Tamu
+            </h2>
+          </div>
+          <p class="md:col-span-6 text-[16px] text-midnight/75 leading-[1.9]">
+            Mohon konfirmasi kehadiran Anda agar kami dapat mempersiapkan penyambutan dengan sebaik-baiknya.
+          </p>
+        </div>
+
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-start">
+          <!-- RSVP Form Column -->
+          <div class="md:col-span-5 bg-ice/55 border hairline-border rounded-2xl p-7 sm:p-9 reveal-on-scroll">
+            <form id="rsvp-form" class="space-y-6" novalidate>
+              <div>
+                <label for="rsvp-name" class="block text-sm font-medium text-midnight mb-2.5">
+                  Nama Lengkap
+                </label>
+                <input
+                  id="rsvp-name"
+                  name="name"
+                  type="text"
+                  required
+                  maxlength="80"
+                  placeholder="Masukkan nama Anda"
+                  class="min-h-[48px] w-full rounded-xl bg-mist border hairline-border px-4 py-3 text-[15.5px] text-midnight placeholder:text-midnight/40 focus:outline-none focus:border-denim"
+                />
+              </div>
+
+              <div>
+                <label for="rsvp-attendance" class="block text-sm font-medium text-midnight mb-2.5">
+                  Konfirmasi Kehadiran
+                </label>
+                <select
+                  id="rsvp-attendance"
+                  name="attendance"
+                  required
+                  class="min-h-[48px] w-full rounded-xl bg-mist border hairline-border px-4 py-3 text-[15.5px] text-midnight focus:outline-none focus:border-denim"
+                >
+                  <option value="Hadir">Hadir</option>
+                  <option value="Tidak Hadir">Tidak Hadir</option>
+                  <option value="Masih Ragu">Masih Ragu</option>
+                </select>
+              </div>
+
+              <div id="guest-count-wrapper">
+                <label for="rsvp-guests" class="block text-sm font-medium text-midnight mb-2.5">
+                  Jumlah Tamu
+                </label>
+                <select
+                  id="rsvp-guests"
+                  name="guests"
+                  class="min-h-[48px] w-full rounded-xl bg-mist border hairline-border px-4 py-3 text-[15.5px] text-midnight focus:outline-none focus:border-denim"
+                >
+                  <option value="1">1 Orang</option>
+                  <option value="2">2 Orang</option>
+                </select>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between mb-2.5">
+                  <label for="rsvp-message" class="block text-sm font-medium text-midnight">
+                    Ucapan &amp; Doa Restu
+                  </label>
+                  <span id="message-counter" class="text-xs text-midnight/50">0 / 350</span>
+                </div>
+                <textarea
+                  id="rsvp-message"
+                  name="message"
+                  rows="4"
+                  required
+                  maxlength="350"
+                  placeholder="Tuliskan doa dan harapan Anda..."
+                  class="w-full rounded-xl bg-mist border hairline-border px-4 py-3.5 text-[15.5px] leading-[1.8] text-midnight placeholder:text-midnight/40 focus:outline-none focus:border-denim resize-none"
+                ></textarea>
+              </div>
+
+              <p id="rsvp-feedback" role="status" class="hidden text-sm rounded-xl px-4 py-3 leading-relaxed"></p>
+
+              <button
+                id="rsvp-submit-btn"
+                type="submit"
+                class="min-h-[48px] w-full inline-flex items-center justify-center rounded-xl bg-denim hover:bg-sky text-mist px-6 py-3.5 text-[15px] font-medium tracking-[0.02em] transition-colors"
+              >
+                Kirim Konfirmasi
+              </button>
+            </form>
+          </div>
+
+          <!-- Guestbook List Column -->
+          <div class="md:col-span-7 space-y-6 reveal-on-scroll">
+            <div class="flex flex-wrap items-center justify-between gap-4 pb-5 border-b hairline-border">
+              <h3 class="font-display text-xl sm:text-2xl font-normal text-midnight">
+                Ucapan Masuk (<span id="wish-total-count">0</span>)
+              </h3>
+              <div class="flex items-center gap-2.5 text-xs font-medium tracking-[0.02em]">
+                <span class="px-3.5 py-1.5 rounded-full bg-arctic/30 text-midnight">
+                  Hadir: <strong id="stat-attending">0</strong>
+                </span>
+                <span class="px-3.5 py-1.5 rounded-full bg-ice text-midnight/80">
+                  Lainnya: <strong id="stat-other">0</strong>
+                </span>
+              </div>
+            </div>
+
+            <!-- Scrollable Wishes Container (max-h-96 overflow-y-auto per PRD) -->
+            <div
+              id="guestbook-list"
+              aria-live="polite"
+              class="guestbook-scroll max-h-96 overflow-y-auto space-y-4 pr-2"
+            >
+              <!-- Populated safely via DOM .textContent in script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-midnight text-ice py-20 pb-32 md:pb-20 px-5 sm:px-8">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-10">
+      <div class="max-w-md space-y-4">
+        <p class="text-xs uppercase tracking-[0.16em] text-arctic">
+          Terima Kasih
+        </p>
+        <h2 class="font-display font-light text-3xl sm:text-4xl text-mist leading-[1.3]">
+          Nadia &amp; Raka
+        </h2>
+        <p class="text-[15.5px] text-ice/75 leading-[1.85]">
+          Kehadiran serta doa tulus Bapak/Ibu/Saudara/i menjadi bagian berharga dalam awal perjalanan keluarga kami.
+        </p>
+      </div>
+
+      <div class="text-sm text-ice/60 space-y-1.5 md:text-right">
+        <p class="text-ice/85 font-medium">Keluarga Besar</p>
+        <p>Bpk. Ir. Hendra Wijaya &amp; Ibu Ratna Kusuma</p>
+        <p>Bpk. Drs. Bambang Santoso &amp; Ibu Dewi Anggraini</p>
+        <p class="pt-3 text-xs tracking-[0.14em] uppercase text-ice/45">
+          Sabtu, 24 April 2027 &mdash; Jakarta
+        </p>
+      </div>
+    </div>
+
+    <div class="max-w-5xl mx-auto mt-14 pt-8 border-t border-ice/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs tracking-[0.08em] text-ice/45">
+      <span class="uppercase font-medium text-ice/70">Naka Weding</span>
+      <span>Undangan Pernikahan Digital &mdash; Nadia &amp; Raka</span>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- LIGHTBOX MODAL (GALERI FOTO)                                          -->
+  <!-- ===================================================================== -->
+  <div
+    id="lightbox-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Pratinjau Foto Galeri"
+    class="fixed inset-0 z-50 hidden bg-midnight/95 p-4 sm:p-8 flex items-center justify-center"
+  >
+    <button
+      id="lightbox-close"
+      type="button"
+      aria-label="Tutup tampilan foto"
+      class="absolute top-4 right-4 sm:top-6 sm:right-6 min-w-[44px] min-h-[44px] rounded-full border border-ice/25 bg-midnight/80 text-mist hover:bg-denim flex items-center justify-center transition-colors"
+    >
+      <i data-lucide="x" class="w-5 h-5" stroke-width="1.5"></i>
+    </button>
+
+    <button
+      id="lightbox-prev"
+      type="button"
+      aria-label="Foto sebelumnya"
+      class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 min-w-[44px] min-h-[44px] rounded-full border border-ice/25 bg-midnight/80 text-mist hover:bg-denim flex items-center justify-center transition-colors"
+    >
+      <i data-lucide="chevron-left" class="w-5 h-5" stroke-width="1.5"></i>
+    </button>
+
+    <figure class="max-w-3xl max-h-[85dvh] flex flex-col items-center gap-4">
+      <img
+        id="lightbox-img"
+        src=""
+        alt=""
+        class="max-h-[74dvh] w-auto max-w-full object-contain rounded-xl border border-ice/15"
+      />
+      <figcaption class="text-center space-y-1">
+        <p id="lightbox-caption" class="text-sm text-ice/90 leading-relaxed"></p>
+        <p id="lightbox-counter" class="text-xs uppercase tracking-[0.16em] text-arctic"></p>
+      </figcaption>
+    </figure>
+
+    <button
+      id="lightbox-next"
+      type="button"
+      aria-label="Foto berikutnya"
+      class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 min-w-[44px] min-h-[44px] rounded-full border border-ice/25 bg-midnight/80 text-mist hover:bg-denim flex items-center justify-center transition-colors"
+    >
+      <i data-lucide="chevron-right" class="w-5 h-5" stroke-width="1.5"></i>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 8. FLOATING AUDIO CONTROLLER & MOBILE BOTTOM NAVIGATION               -->
+  <!-- ===================================================================== -->
+  <audio id="bg-music" src="assets/wedding-music.wav" loop preload="metadata"></audio>
+
+  <button
+    id="audio-toggle-btn"
+    type="button"
+    aria-label="Putar atau jeda musik latar"
+    aria-pressed="false"
+    class="fixed bottom-20 right-4 md:bottom-6 md:right-6 z-40 w-11 h-11 rounded-full bg-midnight text-ice border border-ice/30 shadow-subtle flex items-center justify-center hover:bg-denim transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-sky"
+  >
+    <span id="audio-icon-playing" class="hidden inline-flex animate-spin-slow">
+      <i data-lucide="disc-3" class="w-5 h-5" stroke-width="1.5"></i>
+    </span>
+    <span id="audio-icon-paused" class="inline-flex">
+      <i data-lucide="volume-x" class="w-5 h-5" stroke-width="1.5"></i>
+    </span>
+  </button>
+
+  <!-- Mobile Bottom Navigation Bar (4 Icons: Mempelai, Acara, Galeri, RSVP) -->
+  <nav
+    id="mobile-bottom-nav"
+    aria-label="Navigasi Bawah Mobile"
+    class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-mist/95 border-t hairline-border"
+  >
+    <ul class="grid grid-cols-4 h-16">
+      <li>
+        <a
+          href="#mempelai"
+          data-nav-link="mempelai"
+          class="min-h-[44px] h-full flex flex-col items-center justify-center gap-1.5 text-[11px] tracking-[0.02em] font-medium text-midnight/70 hover:text-denim transition-colors"
+        >
+          <i data-lucide="users" class="w-4 h-4" stroke-width="1.5"></i>
+          <span>Mempelai</span>
+        </a>
+      </li>
+      <li>
+        <a
+          href="#acara"
+          data-nav-link="acara"
+          class="min-h-[44px] h-full flex flex-col items-center justify-center gap-1.5 text-[11px] tracking-[0.02em] font-medium text-midnight/70 hover:text-denim transition-colors"
+        >
+          <i data-lucide="calendar" class="w-4 h-4" stroke-width="1.5"></i>
+          <span>Acara</span>
+        </a>
+      </li>
+      <li>
+        <a
+          href="#galeri"
+          data-nav-link="galeri"
+          class="min-h-[44px] h-full flex flex-col items-center justify-center gap-1.5 text-[11px] tracking-[0.02em] font-medium text-midnight/70 hover:text-denim transition-colors"
+        >
+          <i data-lucide="image" class="w-4 h-4" stroke-width="1.5"></i>
+          <span>Galeri</span>
+        </a>
+      </li>
+      <li>
+        <a
+          href="#rsvp"
+          data-nav-link="rsvp"
+          class="min-h-[44px] h-full flex flex-col items-center justify-center gap-1.5 text-[11px] tracking-[0.02em] font-medium text-midnight/70 hover:text-denim transition-colors"
+        >
+          <i data-lucide="mail" class="w-4 h-4" stroke-width="1.5"></i>
+          <span>RSVP</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main Vanilla JS Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
